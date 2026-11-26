@@ -1,0 +1,246 @@
+/* ==========================================================
+   ВСЁ, ЧТО МОЖНО МЕНЯТЬ, СОБРАНО ЗДЕСЬ, В БЛОКЕ :root
+   Меняй значения — и сайт сразу изменится!
+   ========================================================== */
+
+:root {
+  /* --- ЦВЕТА --- */
+  --bg-color:      #DC143C;   /* цвет фона всей страницы */
+  --text-color:    #8B0000;   /* основной цвет текста */
+  --accent-color:  #FFC0CB;   /* цвет заголовков и акцентов */
+  --card-color:    #ffffff;   /* цвет карточек (фото, стихов) */
+  --border-color:  #f3c6d3;   /* цвет рамок */
+
+  /* --- ШРИФТЫ --- */
+  --font-title: 'Comfortaa', cursive;         /* шрифт заголовков */
+  --font-text:  'Open Sans', sans-serif;      /* шрифт обычного текста */
+}
+
+
+/* ================== ОБЩИЕ НАСТРОЙКИ ================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-text);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Плавные переходы цвета при смене значений в :root */
+body, .shapka, .foto-karta, .stih-karta {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 16px;
+}
+
+
+/* ================== ШАПКА ================== */
+
+.shapka {
+  text-align: center;
+  padding: 60px 20px 40px;
+  background: linear-gradient(180deg, #ffe3ec 0%, var(--bg-color) 100%);
+}
+
+.glavnyy-zagolovok {
+  font-family: var(--font-title);
+  font-size: 48px;
+  color: var(--accent-color);
+  margin-bottom: 15px;
+}
+
+.podzagolovok {
+  font-size: 20px;
+  color: var(--text-color);
+  opacity: 0.8;
+}
+
+
+/* ================== ГЛАВНЫЙ БЛОК (ФОТО + ТЕКСТ) ================== */
+
+.geroy {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.geroy-foto {
+  flex: 1;
+  min-width: 250px;
+}
+
+.geroy-foto img {
+  width: 100%;
+  border: 6px solid var(--card-color);
+  box-shadow: 0 8px 25px rgba(214, 83, 122, 0.15);
+}
+
+.geroy-tekst {
+  flex: 1.2;
+  min-width: 250px;
+}
+
+.geroy-tekst p {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+
+/* ================== ЗАГОЛОВКИ ================== */
+
+.zagolovok {
+  font-family: var(--font-title);
+  font-size: 32px;
+  color: var(--accent-color);
+  margin-bottom: 20px;
+}
+
+.zagolovok-tsentr {
+  font-family: var(--font-title);
+  font-size: 34px;
+  color: var(--accent-color);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+
+/* ================== ГАЛЕРЕЯ ================== */
+
+.galereya {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.foto-ryad {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.foto-karta {
+  background-color: var(--card-color);
+  border: 2px solid var(--border-color);
+  border-radius: 20px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(214, 83, 122, 0.1);
+}
+
+.foto-karta:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+
+.foto-karta img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.podpis {
+  margin-top: 12px;
+  font-size: 16px;
+  color: var(--accent-color);
+  font-weight: 600;
+}
+
+
+/* ================== СТИХИ ================== */
+
+.stihi {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.stihi-ryad {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.stih-karta {
+  background-color: var(--card-color);
+  border: 2px solid var(--border-color);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(214, 83, 122, 0.1);
+}
+
+.stih-karta h3 {
+  font-family: var(--font-title);
+  color: var(--accent-color);
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.stih-karta p {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+
+/* ================== ПОЗДРАВЛЕНИЕ ================== */
+
+.pozdravlenie {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(180deg, var(--bg-color) 0%, #ffe3ec 100%);
+  margin-top: 40px;
+}
+
+.pozdravlenie-tekst {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+
+/* ================== ПОДВАЛ ================== */
+
+.podval {
+  text-align: center;
+  padding: 25px;
+  background-color: var(--accent-color);
+  color: #ffffff;
+  font-size: 16px;
+}
+
+
+/* ================== ДЛЯ ТЕЛЕФОНОВ ================== */
+
+@media (max-width: 700px) {
+  .geroy {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .glavnyy-zagolovok {
+    font-size: 32px;
+  }
+
+  .zagolovok-tsentr {
+    font-size: 26px;
+  }
+
+  .zagolovok {
+    font-size: 26px;
+  }
+}
